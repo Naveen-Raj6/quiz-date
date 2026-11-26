@@ -528,6 +528,40 @@ export default function App() {
                 </p>
               </div>
 
+              {/* Bengaluru itinerary PDF: preview and download after all quiz rounds */}
+              <section className="mx-auto mb-10 max-w-4xl overflow-hidden rounded-3xl border border-white/60 bg-white/90 p-4 shadow-xl sm:p-6">
+                <div className="mb-4 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+                  <div>
+                    <span className="text-xs font-black uppercase tracking-widest text-fuchsia-600">
+                      Your bonus reward
+                    </span>
+                    <h2 className="mt-1 text-xl font-black text-slate-900 sm:text-2xl">
+                      Bengaluru Day Itinerary &amp; Food Budget Guide
+                    </h2>
+                    <p className="mt-1 text-sm text-slate-600">
+                      Preview the guide below or download a copy for your trip.
+                    </p>
+                  </div>
+                  <a
+                    href="/Bengaluru_Day_Itinerary_and_Food_Budget_Guide.pdf"
+                    download="Bengaluru_Day_Itinerary_and_Food_Budget_Guide.pdf"
+                    className="inline-flex shrink-0 items-center justify-center gap-2 rounded-xl bg-fuchsia-600 px-5 py-3 text-sm font-extrabold text-white shadow-lg transition hover:bg-fuchsia-500"
+                  >
+                    Download PDF
+                  </a>
+                </div>
+                <div className="overflow-hidden rounded-2xl border border-slate-200 bg-slate-100">
+                  <iframe
+                    title="Bengaluru Day Itinerary and Food Budget Guide PDF preview"
+                    src="/Bengaluru_Day_Itinerary_and_Food_Budget_Guide.pdf#toolbar=1&navpanes=0&view=FitH"
+                    className="h-[650px] w-full sm:h-[780px]"
+                  />
+                </div>
+                <p className="mt-3 text-center text-xs text-slate-500">
+                  If the preview does not appear in your browser, use the Download PDF button above.
+                </p>
+              </section>
+
               <div className="relative mx-auto max-w-2xl border-l-4 border-fuchsia-500 pl-6">
                 {[0, 1, 2, 3, 4].map(
                   (i) =>
@@ -658,7 +692,7 @@ export default function App() {
                 strokeWidth="5"
                 strokeLinecap="round"
                 strokeLinejoin="round"
-                initial={{ opacity: 0, scale: 0.8 }}
+                initial={{ opacity: 0, scale: 0.85 }}
                 animate={{ opacity: 1, scale: 1 }}
                 transition={{ duration: 0.5, ease: 'easeOut' }}
               />
