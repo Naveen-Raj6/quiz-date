@@ -658,9 +658,9 @@ export default function App() {
                 strokeWidth="5"
                 strokeLinecap="round"
                 strokeLinejoin="round"
-                initial={{ pathLength: 0 }}
-                animate={{ pathLength: 1 }}
-                transition={{ duration: 0.5 }}
+                initial={{ opacity: 0, scale: 0.8 }}
+                animate={{ opacity: 1, scale: 1 }}
+                transition={{ duration: 0.5, ease: 'easeOut' }}
               />
             </svg>
             <p className="mt-2 max-w-md text-lg font-black text-lime-200">{cheer}</p>
